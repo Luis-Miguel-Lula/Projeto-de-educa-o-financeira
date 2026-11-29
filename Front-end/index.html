@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Aprende+ | Educação Financeira</title>
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <!-- CABEÇALHO -->
+    <header>
+      <div class="logo">Aprende<span>+</span></div>
+
+      <nav>
+        <a href="#">Início</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#">Sobre</a>
+      </nav>
+
+      <input
+        type="search"
+        class="pesquisa"
+        placeholder="Buscar cursos..."
+        id="pesquisa"
+      />
+
+      <button class="entrar">Entrar</button>
+    </header>
+
+    <!-- BANNER -->
+    <section class="banner">
+      <div>
+        <span class="destaque">EDUCAÇÃO FINANCEIRA</span>
+
+        <h1>
+          Aprenda a cuidar do seu dinheiro e <span>construa seu futuro!</span>
+        </h1>
+
+        <p>
+          Aprenda sobre organização financeira, controle de gastos e
+          investimentos no seu próprio ritmo.
+        </p>
+
+        <a href="#cursos" class="botao"> Explorar cursos → </a>
+      </div>
+    </section>
+
+    <!-- ÁREA DE CURSOS -->
+    <main class="cursos" id="cursos">
+      <div class="titulo-area">
+        <h2>Explore nossos cursos</h2>
+
+        <p>Escolha uma categoria e comece sua jornada financeira.</p>
+      </div>
+
+      <!-- FILTROS DE CATEGORIA -->
+      <div class="categorias">
+        <button class="filtro ativo" data-categoria="todos">
+          Todos os cursos
+        </button>
+
+        <button class="filtro" data-categoria="gestao">Gestão de Gastos</button>
+
+        <button class="filtro" data-categoria="investimentos">
+          Investimentos
+        </button>
+      </div>
+
+      <!-- LISTA DE CURSOS -->
+      <section id="lista-cursos" class="lista-cursos">
+        <!-- OS CURSOS SERÃO INSERIDOS PELO JAVASCRIPT -->
+      </section>
+
+      <!-- ÁREA DE MÓDULOS -->
+      <section id="area-modulos" class="area-modulos">
+        <!-- OS MÓDULOS SERÃO INSERIDOS PELO JAVASCRIPT -->
+      </section>
+    </main>
+
+    <!-- CHAMADA FINAL -->
+    <section class="inscricao">
+      <div>
+        <h2>Seu futuro financeiro começa aqui!</h2>
+        <p>Aprenda um pouco todos os dias e desenvolva novos conhecimentos.</p>
+      </div>
+
+      <button onclick="voltarCursos()">Explorar cursos →</button>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+      <div>
+        <h2>Aprende+</h2>
+        <p>Aprender é evoluir.</p>
+      </div>
+
+      <div>
+        <a href="#">Início</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#">Contato</a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

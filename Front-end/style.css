@@ -1,0 +1,456 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f5f9ff;
+  color: #173b27;
+  padding-top: 90px;
+}
+
+/* CABEÇALHO FIXO */
+
+header {
+  background: white;
+  padding: 20px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  box-shadow: 0 2px 8px #00000010;
+  /* Cabeçalho preso à tela */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #14532d;
+}
+
+.logo span {
+  color: #2563eb;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #1e3a5f;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #16a34a;
+}
+
+.pesquisa {
+  padding: 12px;
+  border: 1px solid #d1e5d5;
+  border-radius: 10px;
+  outline-color: #2563eb;
+}
+
+.entrar {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* BANNER */
+
+.banner {
+  background: linear-gradient(120deg, #052e16, #14532d, #1e40af);
+  color: white;
+  padding: 85px 10%;
+}
+
+.destaque {
+  color: #86efac;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.banner h1 {
+  font-size: 42px;
+  max-width: 650px;
+  margin: 20px 0;
+}
+
+.banner h1 span {
+  color: #86efac;
+}
+
+.banner p {
+  font-size: 18px;
+  max-width: 550px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.botao {
+  display: inline-block;
+  background: #22c55e;
+  color: #052e16;
+  padding: 15px 25px;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+/* ÁREA DE CURSOS */
+
+.cursos {
+  padding: 55px 8%;
+}
+
+.titulo-area h2 {
+  font-size: 30px;
+  color: #14532d;
+  margin-bottom: 10px;
+}
+
+.titulo-area p {
+  color: #647568;
+}
+
+/* CATEGORIAS COMO FILTROS */
+
+.categorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.filtro {
+  padding: 13px 20px;
+  border: 1px solid #dbeafe;
+  background: white;
+  color: #1e3a5f;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.filtro:hover {
+  border-color: #16a34a;
+}
+
+.filtro.ativo {
+  background: #14532d;
+  color: white;
+  border-color: #14532d;
+}
+
+/* CARDS DE CURSOS */
+
+.lista-cursos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #dbeafe;
+  box-shadow: 0 3px 12px #00000010;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 7px 18px #00000015;
+}
+
+.card img {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+}
+
+.card-conteudo {
+  padding: 22px;
+}
+
+.etiqueta {
+  display: inline-block;
+  background: #dcfce7;
+  color: #166534;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  color: #14532d;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #647568;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.info-curso {
+  color: #647568;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.card button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.card button:hover {
+  background: #14532d;
+}
+
+/* ÁREA DO CURSO */
+
+.area-modulos {
+  display: none;
+}
+
+.area-modulos.visivel {
+  display: block;
+}
+
+.lista-cursos.oculto {
+  display: none;
+}
+
+/* BOTÃO VOLTAR */
+
+.voltar {
+  background: none;
+  border: none;
+  color: #2563eb;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+/* CABEÇALHO DO CURSO */
+
+.cabecalho-curso {
+  background: linear-gradient(120deg, #14532d, #2563eb);
+  color: white;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+.cabecalho-curso h2 {
+  margin: 12px 0;
+  font-size: 28px;
+}
+
+/* DIVISÃO LATERAL */
+
+.conteudo-curso {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+/* MENU LATERAL */
+
+.menu-modulos {
+  background: white;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.menu-modulos h3 {
+  color: #14532d;
+  margin-bottom: 15px;
+}
+
+.lista-modulos {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modulo-item {
+  background: #f5f9ff;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 14px;
+  text-align: left;
+  cursor: pointer;
+  color: #1e3a5f;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.modulo-item:hover {
+  background: #dcfce7;
+}
+
+.modulo-item.ativo {
+  background: #14532d;
+  color: white;
+  border-color: #14532d;
+}
+
+/* ÁREA DOS CONTEÚDOS */
+
+.painel-conteudo {
+  background: white;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  min-height: 450px;
+  padding: 25px;
+}
+
+.painel-conteudo h3 {
+  color: #14532d;
+  margin-bottom: 15px;
+}
+
+/* ESPAÇO RESERVADO PARA AULAS */
+
+.espaco-aula {
+  min-height: 340px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 10px;
+  background: #f8fafc;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+  .conteudo-curso {
+    grid-template-columns: 1fr;
+  }
+  .lista-modulos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .painel-conteudo {
+    min-height: 350px;
+  }
+}
+
+/* SEÇÃO DE INSCRIÇÃO */
+
+.inscricao {
+  margin: 50px 8%;
+  padding: 40px;
+  background: linear-gradient(120deg, #14532d, #166534, #2563eb);
+  color: white;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.inscricao h2 {
+  margin-bottom: 12px;
+  color: white;
+}
+
+.inscricao p {
+  color: #e0f2fe;
+  line-height: 1.6;
+}
+
+.inscricao button {
+  background: white;
+  color: #14532d;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.inscricao button:hover {
+  background: #dcfce7;
+}
+
+/* RODAPÉ */
+
+footer {
+  background: #102c50;
+  color: white;
+  padding: 40px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+footer h2 {
+  color: #86efac;
+  margin-bottom: 10px;
+}
+
+footer p {
+  color: #dbeafe;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+  margin-right: 15px;
+}
+
+footer a:hover {
+  color: #86efac;
+}
+
+/* AJUSTE PARA CELULARES */
+
+@media (max-width: 600px) {
+  .inscricao {
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 30px 5%;
+    padding: 25px;
+  }
+  footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
